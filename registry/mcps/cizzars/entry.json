@@ -10,7 +10,7 @@
     "url": "https://cizzars.com.br"
   },
   "homepage": "https://cizzars.com.br",
-  "icon": "./icon.png",
+  "icon": "https://app.cizzars.com.br/images/icons/pwa/512.png",
   "tags": [
     "sales",
     "business"
