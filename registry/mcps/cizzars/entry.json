@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "cizzars",
+  "type": "mcp",
+  "name": "Cizzars CRM",
+  "tagline": "Read and update your Cizzars CRM from Cline",
+  "description": "Connect Cline to Cizzars, the AI-native CRM by Ingrave Soluções. Search, create, update and organize companies, people, opportunities, tasks, notes and custom objects; manage views, dashboards, workflows, email and calendar records, and workspace settings. The hosted server uses Streamable HTTP and signs in with OAuth 2.1 (PKCE), so no API key is required. A static API key sent as an `Authorization: Bearer` header is also supported.",
+  "author": {
+    "name": "Ingrave Soluções",
+    "url": "https://cizzars.com.br"
+  },
+  "homepage": "https://cizzars.com.br",
+  "icon": "./icon.png",
+  "tags": [
+    "sales",
+    "business"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cizzars",
+      "--transport",
+      "http",
+      "https://app.cizzars.com.br/mcp"
+    ],
+    "notes": "After installing, complete the Cizzars OAuth sign-in in your browser and approve access to your workspace. A Cizzars account is required. Optional: to use a static API key instead of OAuth, add `--header \"Authorization: Bearer <your-api-key>\"` to the install command."
+  }
+}
